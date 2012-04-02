@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Maria's blog{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="/">Maria's blog</a></h1>
+    <nav>
+      <a href="/">posts</a> |
+      <a href="/archive/">archive</a> |
+      <a href="/feeds/atom/">atom</a>
+    </nav>
+  </header>
+  <main>
+  {% block content %}{% endblock %}
+  </main>
+  <footer>
+    <p>Django 1.3 &middot; no JS, no tracking</p>
+  </footer>
+</body>
+</html>
